@@ -4,7 +4,6 @@
 bxtv.3a.ink
 event.pull.hebtv.com/jishi/cp
 event.pull.hebtv.com/live/live101
-catvod
 207.56.13.146
 live.264788.xyz
 ali-m-l.cztv.com
